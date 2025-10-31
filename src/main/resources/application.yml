@@ -1,0 +1,29 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/myDB
+    username: root
+    password: Sangram@2003
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQLDialect
+        format_sql: true
+    show-sql: true
+
+  jackson:
+    date-format: yyyy-MM-dd HH:mm:ss
+    time-zone: UTC
+
+logging:
+  level:
+    org.springframework.context: DEBUG
+    org.springframework.boot.autoconfigure: DEBUG
+    com.example.org: DEBUG
+    org.hibernate.SQL: DEBUG
